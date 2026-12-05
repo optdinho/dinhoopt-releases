@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-2\.1\.15-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-2\.2\.0-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-22c55e?style=for-the-badge&logo=windows11&logoColor=white" alt="Plataforma" />
   <img src="https://img.shields.io/badge/build-passing-22c55e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Build" />
   <img src="https://img.shields.io/badge/coverage-95.8%25-22c55e?style=for-the-badge&logo=vitest&logoColor=white" alt="Coverage" />
@@ -31,7 +31,7 @@
 
 <p align="center">
   <a href="https://github.com/optdinho/dinhoopt-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.1\.15-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
+    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.2\.0-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
   </a>
 </p>
 
@@ -49,6 +49,20 @@
 > Histórico completo das versões anteriores em **[Todas as versões](https://github.com/optdinho/dinhoopt-releases/releases)**.
 
 <!-- novidades:start -->
+
+### 2\.2\.0
+
+## 2.2.0 - 2026-12-05
+
+### Destaques
+- **Verificacao de malware mais rapida e estavel**: analises de assinaturas rodam em segundo plano (menor travamento da interface) com paralelismo real durante a varredura.
+- **Regras de terceiros em modo conservador**: compilacao com validacao mais rigida (safeRules), descarte de padroes problematicos e include desativado para reduzir riscos ao baixar catalogos remotos.
+- **Catalogo de limpeza mais confiavel**: validacao automatica de regras no CI, caminhos corrigidos (Teams, editores VS Code/Cursor/Windsurf, caches de GPU AMD/NVIDIA, npm/pnpm/Bun/Gradle/Conda, VLC, Google Earth, Catsxp/Windsurf) e descarte seguro de regras com variaveis invalidas.
+- **Atualizacoes de dependencias**: stack atualizado (Vite, Vitest, Electron/Vite tooling, i18next, libs diversas) com ajustes de i18n e manutencao do motor de regras YARA-X 1.23.0 via @litko/yara-x 0.14.0.
+
+### Seguranca e estabilidade
+- Menos congelamento da janela durante verificacoes com muitas regras.
+- Regras invalidas ou fora do perfil seguro deixam de ser aceitas silenciosamente no fluxo de compilacao.
 
 ### 2\.1\.15
 
@@ -108,16 +122,6 @@ falhava no sítio onde é mais natural: em cima do próprio chip, logo depois de
 rebitar. Os chips ficavam desativados durante a escuta e o Chromium não entrega eventos de
 rato a controlos desativados, por isso o clique não chegava a lado nenhum. Agora rebita em
 qualquer ponto da janela e mostra uma dica enquanto está à espera.
-
-### 2\.1\.11
-
-**🖱️ Atalhos no rato.** O botão do meio (scroll click) passa a poder salvar clip, tirar
-screenshot ou controlar o microfone — sozinho ou com `Ctrl`/`Alt`/`Shift`, por exemplo
-`Ctrl+Mouse3`. Dispara uma vez por clique e o jogo continua a receber o botão.
-
-**📅 Licença sem surpresas.** O separador de ativação mostra quantos dias faltam e a data
-exacta de expiração, com aviso verde, âmbar ou vermelho. Licenças permanentes mostram
-"Licença vitalícia".
 
 <!-- novidades:end -->
 
