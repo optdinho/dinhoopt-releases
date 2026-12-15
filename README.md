@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-2\.2\.0-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-2\.2\.1-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-22c55e?style=for-the-badge&logo=windows11&logoColor=white" alt="Plataforma" />
   <img src="https://img.shields.io/badge/build-passing-22c55e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Build" />
   <img src="https://img.shields.io/badge/coverage-95.8%25-22c55e?style=for-the-badge&logo=vitest&logoColor=white" alt="Coverage" />
@@ -31,7 +31,7 @@
 
 <p align="center">
   <a href="https://github.com/optdinho/dinhoopt-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.2\.0-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
+    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.2\.1-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
   </a>
 </p>
 
@@ -50,8 +50,18 @@
 
 <!-- novidades:start -->
 
+### 2\.2\.1
+
+# 2.2.1
+
+- **Segurança**: navegações inesperadas da janela principal para fora do app passam a ser bloqueadas (defesa em profundidade).
+- **Atualização tecnológica**: Electron 45.7.0, Vite 8.4.3, Biome 2.6.11, Playwright 1.66.0, i18next 27.2.12, jsdom 31.3.0, lucide-react 1.91.0, framer-motion 15.0.2, systeminformation 6.0.2 e tipos atualizados.
+- **Motor de captura (Windows)**: Vortice DXGI/Direct3D11/MediaFoundation atualizados para 3.9.0.
+- **Qualidade**: TS 8622/8622, C# 2709/2709 (Release, 0 ignorados), Biome 0, E2E 40/40, build OK.
+
 ### 2\.2\.0
 
+<!-- novidades:end -->
 ## 2.2.0 - 2026-12-05
 
 ### Destaques
