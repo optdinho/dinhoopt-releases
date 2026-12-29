@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versão-2\.2\.2-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
+  <img src="https://img.shields.io/badge/versão-2\.2\.3-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Versão" />
   <img src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-22c55e?style=for-the-badge&logo=windows11&logoColor=white" alt="Plataforma" />
   <img src="https://img.shields.io/badge/build-passing-22c55e?style=for-the-badge&logo=githubactions&logoColor=white" alt="Build" />
   <img src="https://img.shields.io/badge/coverage-95.8%25-22c55e?style=for-the-badge&logo=vitest&logoColor=white" alt="Coverage" />
@@ -31,7 +31,7 @@
 
 <p align="center">
   <a href="https://github.com/optdinho/dinhoopt-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.2\.2-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
+    <img src="https://img.shields.io/badge/Baixar-DiNho_Optimizer_2\.2\.3-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
   </a>
 </p>
 
@@ -49,6 +49,13 @@
 > Histórico completo das versões anteriores em **[Todas as versões](https://github.com/optdinho/dinhoopt-releases/releases)**.
 
 <!-- novidades:start -->
+
+### 2\.2\.3
+
+- **Clips — guardar replay fica muito mais leve**: ao salvar um clipe curto (ex.: 30 s) de um buffer longo gravado em disco (ex.: 120 s), o motor lê do disco só os segundos necessários. Em teste real de gravação A/B, a leitura do buffer no save caiu de ~249 MB para ~62 MB (−75%), a preparação do save ficou ~73% mais rápida e o aumento de memória durante o save passou de ~288 MB para ~45 MB.
+- **Clips — motor de captura mais leve na memória**: reutilização das views de vídeo da GPU por textura e pool de buffers de pacotes separado por tamanho, reduzindo recriações e pressão no coletor de lixo durante a gravação. CQ, resolução, FPS e codec permanecem exatamente os escolhidos.
+- **Verificação de malware (YARA-X 1.25.0)**: motor de assinaturas atualizado de YARA-X 1.23.0 para 1.25.0 (`@litko/yara-x` 0.15.0), com cache de regras vinculada à versão/formato do motor.
+- **Atualização tecnológica**: Electron 45.8.2, Vite 8.4.6, TypeScript 7.1.2, Biome 2.6.12, Vitest 5.1.2, framer-motion 15.0.3, lucide-react 1.96.0, i18next 27.2.17 e NAudio 3.4.0 / CsWin32 0.3.382 no motor.
 
 ### 2\.2\.2
 
